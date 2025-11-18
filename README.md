@@ -41,7 +41,8 @@ source openrc admin admin
 ./unstack.sh    # Stop services
 ./clean.sh      # Remove everything
 
-![Uploading image.png…]()
+<img width="1407" height="1034" alt="image" src="https://github.com/user-attachments/assets/36230c3b-35f0-4525-bb82-839f4536fd14" />
+
 
 
 # PuTTY/SSH Connection
